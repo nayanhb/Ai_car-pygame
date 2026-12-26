@@ -8,14 +8,14 @@ class Box:
         self.rect = py.Rect((0,0),(size,size))
         self.rect.center = x,y
 
-    def update(self, dx: float, dt: float):
-        speed = 590
+    def update(self, dx: float, dt):
+        speed = 400
         if dx > 0:
-            self.x += speed * dt
-            self.rect.centerx = self.x  # ty: ignore[invalid-assignment]
+            self.x += speed*dt
+            self.rect.centerx = self.x
         elif dx < 0:
-            self.x -= speed * dt
-            self.rect.centerx = self.x  # ty: ignore[invalid-assignment]
+            self.x -= speed*dt
+            self.rect.centerx = self.x 
 
     def draw(self, screen: py.Surface):
         py.draw.rect(screen,(0,200,0),self.rect)

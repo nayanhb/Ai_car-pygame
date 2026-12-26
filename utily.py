@@ -33,4 +33,4 @@ def getIntersection(l, b):
     return None
 
 def length(pos,targ):
-    return ((pos[0] - targ[0])**2 + (pos[0] - targ[0]))**0.5
+    return ((pos[0] - targ[0])**2 + (pos[1] - targ[1]))**0.5

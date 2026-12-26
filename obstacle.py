@@ -2,10 +2,10 @@ import pygame as py
 
 
 class Obstacle:
-    def __init__(self, x: float, size: float, space: float, WEDTH: float, speed= 200):
+    def __init__(self, x: float, size: float, space: float, WEDTH: float, speed=200):
         self.x = x
         self.y = -size
-        self.size = 0
+        self.size = size
         self.WEDTH = WEDTH
         self.space = space
         

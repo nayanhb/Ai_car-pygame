@@ -1,17 +1,19 @@
-from typing import Union
 import pygame as py
-import math
+import math, numpy as np
 
 from box import Box
 
 import utily
 
+def readings_to_input(sens) -> np.array:
+    r = [0.0 if r == None else r["offset"] for r in sens]
+    return np.array(r).reshape(1,-1)
 
 class Sensor:
     def __init__(self, ai: Box):
         self.ai = ai
-        self.raycount = 10
-        self.raylength = 600
+        self.raycount = 14
+        self.raylength = 1000
         self.rayspread = math.pi * 1.2
 
         self.rays = []
@@ -31,7 +33,7 @@ class Sensor:
                 self.ai.y - math.cos(rayangle) * self.raylength,
             ]
             self.rays.append([start, end])
-        """"""
+        """""";
         
         self.readings = []
         for ray in self.rays:
@@ -78,6 +80,7 @@ class Sensor:
             minOffset = min(offsets)
             for touch in touches:
                 if touch["offset"] == minOffset:
+                    touch["offset"] = 1 - touch["offset"]
                     return touch
 
     def draw(self, screen):

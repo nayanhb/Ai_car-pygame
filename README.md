@@ -1,4 +1,8 @@
-# time pass ai
+# Ai car(box)
+
+My first small working ai project.
+
+(Thought it has many things to improve 😅)
 
 ## Getting started
 
@@ -12,4 +16,4 @@ pip install -r requirements.txt
 
 ## Author
 
-...
+Nayan Jyoti Mech
