@@ -1,7 +1,7 @@
 from random import randint, sample
 from sensor import Sensor
 from box import Box
-from neural_natwork import AI, rng, np
+from neural_network import AI, rng, np
 
 
 class Pop:

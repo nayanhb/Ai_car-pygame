@@ -3,7 +3,7 @@ import math, numpy as np
 
 from box import Box
 
-import utily
+import utils
 
 def readings_to_input(sens) -> np.array:
     r = [0.0 if r == None else r["offset"] for r in sens]

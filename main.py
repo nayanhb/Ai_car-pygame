@@ -3,7 +3,7 @@ from obstacle import Obstacle
 from sensor import Sensor
 from box import Box
 from population import Pop
-from neural_natwork import AI
+from neural_network import AI
 
 import pygame as py
 import random
